@@ -14,6 +14,7 @@ Construo pipelines e modelos de dados em **Databricks, PySpark e SQL**, da inges
 |---|---|---|
 | [**telecom-lakehouse-pyspark**](https://github.com/GSBorg3s-95/telecom-lakehouse-pyspark) | Lakehouse medalhão de telecom com SCD Tipo 2, join point-in-time, Data Quality com quarentena e pipeline idempotente | PySpark · Delta Lake · Airflow · Databricks |
 | [**bcb-indicadores-elt**](https://github.com/GSBorg3s-95/bcb-indicadores-elt) | ELT incremental da API do Banco Central com painel de juro real e inflação, 22 testes de dados no dbt | Python · dbt · DuckDB · Airflow · CI |
+| [**squad-agentes-dados**](https://github.com/GSBorg3s-95/squad-agentes-dados) | Squad de dados multiagente: um Tech Lead delega para Engenheiro, Analista e Cientista de IA, com guardrails e relatório final | LangGraph · LangChain · Claude · DuckDB · scikit-learn |
 
 ---
 
@@ -23,7 +24,7 @@ Construo pipelines e modelos de dados em **Databricks, PySpark e SQL**, da inges
 **Linguagens:** Python · SQL · T-SQL · SAS · DAX
 **Bancos:** SQL Server · Teradata · PostgreSQL · Azure SQL · Oracle · DuckDB
 **Cloud e DevOps:** Azure (Databricks, Data Factory, Synapse) · Git · GitHub Actions · CI/CD
-**BI e IA:** Power BI · Excel avançado · LLMs · RAG · LangChain · agentes de IA
+**BI e IA:** Power BI · Excel avançado · LLMs · RAG · LangChain · LangGraph · sistemas multiagente
 
 ---
 
